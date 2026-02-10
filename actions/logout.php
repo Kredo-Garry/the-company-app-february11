@@ -6,4 +6,5 @@
 
     // Call the method
     $user->logout();
+    //sample changes only
 ?>
